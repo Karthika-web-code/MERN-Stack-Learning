@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 10 - Functions</title>
+</head>
+<body>
+
+    <h1>JavaScript Functions</h1>
+
+    <script>
+
+    function welcomeMessage() {
+        console.log("Welcome to the Job Tracker");
+    }
+
+    welcomeMessage();
+    welcomeMessage();
+    welcomeMessage();
+
+    // Parameters and Arguments
+    function studentDetails(Studentname, Collegename, Graduationyear){
+            console.log("Student Name: " + Studentname);
+            console.log("College Name: " + Collegename);
+            console.log("Graduation Year: " + Graduationyear);
+    }
+    studentDetails("Karthika", "PBR VITS", 2027);
+
+    function internshipDetails(companyName, jobRole, monthlyStipend){
+        console.log("Company Name: " + companyName);
+        console.log("Job Role: " + jobRole);
+        console.log("Monthly Stipend: " + monthlyStipend);
+    }
+    internshipDetails("Deloitte", "Data Analyst", 10000);
+    internshipDetails("TCS", "Web Development", 15000);
+    internshipDetails("Google", "Full Stack", 20000);
+
+    // Return in functions
+
+    function addNumbers(a, b){
+        return a+b;
+    }
+    let sum = addNumbers(25, 15);
+    console.log(" Total sum: " + sum);
+
+    function calculateAnnualStipend(monthlyStipend){
+        return monthlyStipend * 12;
+    }
+    let AnnualStipend = calculateAnnualStipend(12500);
+    console.log("Annual Stipend: " + AnnualStipend);
+
+    function calculateApplications(appliedApplications, selectedApplications){
+        return appliedApplications + selectedApplications;
+    }
+    let totalApplications = calculateApplications(8, 2);
+    console.log("Total Application: " + totalApplications);
+
+    // without return
+
+    function testFunction() {
+    console.log("Hello");
+    return 100;
+    console.log("Welcome");
+    }
+
+    let answer = testFunction();
+
+    console.log(answer);
+
+    // Function Expression
+
+    const welcomeStudent = function(){
+        console.log("Welcome to JavaScript Learning.");
+    }
+    welcomeStudent();
+    welcomeStudent();
+
+    const calculateStipend = function(monthlyStipend){
+        return monthlyStipend * 12;
+    }
+    let annualStipend = calculateStipend(15000);
+    console.log("Annual Stipend: " + annualStipend);
+
+    const displayStatus = function(companyname, applicationStatus){
+        console.log("Company Name: " + companyname);
+        console.log("Application Status: " + applicationStatus);
+    }
+    displayStatus("Infosys", "Selected");
+    displayStatus("Deloitte", "Applied");
+
+    // Arrow Function
+
+    const welcomeMsg = () =>{
+        console.log("Welcome to Internship Tracker.");
+    }
+    welcomeMsg();
+
+    const jobDetails = (companyname, jobrole, applicationstatus) =>{
+        console.log("Company: "+ companyname);
+        console.log("Role: "+ jobrole);
+        console.log("Application Status: "+ applicationstatus);
+    }
+    let details = jobDetails("Infosys", "Data Analyst", "Applied");
+
+    const annualStipendCalculate = (monthlystipend) => monthlystipend * 12;
+    let annualstipend = annualStipendCalculate(12000);
+    console.log(annualstipend);
+
+    const addNumber = (a, b) => a+b;
+    let addition = addNumber(50, 25);
+    console.log(addition);
+    </script>
+
+</body>
+</html>

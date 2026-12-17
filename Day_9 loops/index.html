@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 9 - Loops</title>
+</head>
+<body>
+
+    <h1>JavaScript Loops</h1>
+
+    <script>
+
+    // FOR LOOP
+
+    for(let i= 1;i<=10;i++){
+        console.log(i);
+    }
+    for(i = 2;i <=20;i++){
+        if (i%2 == 0){
+            console.log(i);
+        }
+    }
+    for(i=1;i<=5;i++){
+        console.log("Internship Application " + i);
+    }
+
+    // WHILE LOOP 
+
+    i = 1;
+    while(i <= 10){
+        console.log(i);
+        i++;
+    }
+    i = 2;
+    while(i <= 20){
+        if (i%2 == 0){
+            console.log(i);
+        }
+        i += 2;
+    }
+    i = 1;
+    while(i <= 5){
+        console.log("Job Application "+ i);
+        i++;
+    }
+
+    // DO WHILE LOOP
+
+    i = 1;
+    do {
+        console.log(i);
+        i++;
+    } while (i <= 10);
+    
+    i = 2;
+     do {
+        console.log(i);
+        i += 2;
+    } while (i <= 20);
+
+    i = 1;
+    do {
+        console.log("Internship Application " + i);
+        i++;
+    } while (i <= 5);
+
+    // BREAK STATEMENT
+    for( let i=1; i<= 10;i++){
+        if (i===6){
+            break;
+        }
+        console.log(i);
+    }
+    for( let i=1; i<=10;i++){
+        if(i=== 4){
+            break;
+        }
+        console.log("Internship Application "+ i);
+    }
+
+    // CONTINUE STATEMENT : which skips the particular number,etc
+    for(let i=1;i<=10;i++){
+        if(i===5){
+            continue;
+        }
+        console.log(i);
+    }
+    for(let i=1;i<=5;i++){
+        if(i === 3){
+            continue;
+        }
+        console.log("Internship Application "+ i);
+    }
+
+    // NESTED LOOPS
+    for(let company = 1; company <=2; company++){
+        for(let role = 1; role <=3; role++){
+            console.log("Company "+ company +" - Roles "+ role);
+        }
+    }
+
+    </script>
+
+</body>
+</html>

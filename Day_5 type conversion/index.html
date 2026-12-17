@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 5 - Type Conversion</title>
+</head>
+<body>
+
+    <h1>Job & Internship Application Tracker</h1>
+
+    <script>
+
+        // Task 1: String to Number
+
+        let expectedStipend = "10000";
+
+        let stipendNumber = Number(expectedStipend);
+
+        console.log(stipendNumber);
+        console.log(typeof stipendNumber);
+
+
+        // Task 2: Number to String
+
+        let applicationCount = 5;
+
+        let countText = String(applicationCount);
+
+        console.log(countText);
+        console.log(typeof countText);
+
+
+        // Task 3: Type Coercion
+
+        let monthlyStipend = "10000";
+        let bonus = 2000;
+
+        console.log(monthlyStipend + bonus);
+
+
+        // Task 4: Correct Calculation
+
+        let totalStipend = Number(monthlyStipend) + bonus;
+
+        console.log(totalStipend);
+
+
+        // Task 5: Check Invalid Input
+
+        let userInput = "Hello";
+
+        let convertedValue = Number(userInput);
+
+        console.log(convertedValue);
+        console.log(Number.isNaN(convertedValue));
+
+    </script>
+
+</body>
+</html>

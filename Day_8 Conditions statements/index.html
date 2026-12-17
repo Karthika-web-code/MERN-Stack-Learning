@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day - 8 Conditional Statements</title>
+</head>
+<body>
+    <h1>JavaScript Conditional Statements</h1>
+    <script>
+
+    // IF, ELSE CONDITIONS
+    let marks = 75;
+    if (marks >= 40){
+        console.log("Pass");
+    } else{
+        console.log("Fail");
+    }
+
+    let stipend = 8000;
+    if (stipend >= 10000){
+        console.log("Good Opportunity");
+    } else{
+        console.log("Consider other opportunities");
+    }
+
+    let status = "Applied";
+    if (status == "Selected"){
+        console.log("Congratulations!");
+    } else{
+        console.log("Waiting for results.");
+    }
+
+    // ELSE IF CONDITION
+
+    let applicationStatus = "Interview";
+    if (applicationStatus === "Selected"){
+        console.log("Congratulations! You're selected.");
+    } else if (applicationStatus === "Interview"){
+        console.log("Prepare for Interview.");
+    } else{
+        console.log("Application is under review.")
+    }
+
+    // NESTED IF CONDITION
+
+    let graduationYear = 2027;
+    let cgpa = 6.5;
+    if (graduationYear === 2027){
+        if (cgpa >= 7.0){
+            console.log("Eligible for Internship.")
+        } else{
+            console.log("CGPA is not satisfied")
+        }
+    } else {
+        console.log("Graduation year is not satisfied.")
+    }
+
+    // SWITCH STATEMENTS
+
+    applicationStatus = "Applied";
+    switch (applicationStatus){
+        case "Applied":
+            console.log("Application submitted successfully.");
+            break;
+        case "Interview":
+            console.log("Prepare for your interview.");
+            break;
+        case "Selected":
+            console.log("Congratulations!You're selected.");
+            break;
+        case "Rejected":
+            console.log("Better luck next time.");
+            break;
+        default:
+            console.log("Unknown application status.");
+    }
+
+    // TERNARY OPERATOR
+
+    stipend = 12000;
+    let result = stipend >= 10000 ? "Eligible" : "Not Eligible";
+    console.log(result)
+
+    let interviewScheduled = false;
+    let review = interviewScheduled === true ? "Interview Scheduled" : "No Interview Scheduled";
+    console.log(review)
+
+    </script>
+</body>
+</html>

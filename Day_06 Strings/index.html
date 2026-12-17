@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 6 - JavaScript Strings</title>
+</head>
+<body>
+
+    <h1>Job & Internship Application Tracker</h1>
+
+    <script>
+
+        // Task 1: Creating strings
+
+        let companyName = "  infosys  ";
+        let jobRole = "Data Analyst";
+        let applicationStatus = "Applied";
+
+        console.log(companyName);
+        console.log(jobRole);
+        console.log(applicationStatus);
+
+
+        // Task 2: String length
+
+        console.log(jobRole.length);
+
+
+        // Task 3: Accessing characters
+
+        console.log(jobRole[0]);
+        console.log(jobRole[jobRole.length - 1]);
+
+
+        // Task 4: Cleaning company name
+
+        let cleanCompanyName = companyName.trim();
+
+        console.log(cleanCompanyName);
+
+
+        // Task 5: Changing letter case
+
+        console.log(cleanCompanyName.toUpperCase());
+        console.log(cleanCompanyName.toLowerCase());
+
+
+        // Task 6: Checking text
+
+        console.log(jobRole.includes("Data"));
+        console.log(jobRole.startsWith("Data"));
+        console.log(jobRole.endsWith("Analyst"));
+
+
+        // Task 7: Replacing text
+
+        let updatedRole = jobRole.replace("Data", "Business");
+
+        console.log(updatedRole);
+
+
+        // Task 8: Extracting text
+
+        console.log(jobRole.slice(0, 4));
+
+
+        // Task 9: Template literals
+
+        console.log(`Company: ${cleanCompanyName}`);
+        console.log(`Role: ${jobRole}`);
+        console.log(`Status: ${applicationStatus}`);
+
+    </script>
+
+</body>
+</html>
